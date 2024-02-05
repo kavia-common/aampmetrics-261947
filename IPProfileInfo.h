@@ -38,7 +38,8 @@
  */
 class CProfileInfo
 {
-private:
+/*private:*/
+protected:
 	CHTTPStatistics * mpManifestStat;
 	CFragmentStatistics * mpFragmentStat;
 	int mWidth;     /**< Frame width */
