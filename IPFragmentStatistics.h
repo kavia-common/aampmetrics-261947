@@ -33,7 +33,7 @@
  */
 class CFragmentStatistics
 {
-private:
+protected:
 	CHTTPStatistics * pNormalFragmentStat;
 
 	CHTTPStatistics * pInitFragmentStat;

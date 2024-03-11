@@ -5,4 +5,4 @@ add_subdirectory(IPHTTPStatistics)
 add_subdirectory(VideoCMCDHeaders)
 add_subdirectory(AudioCMCDHeaders)
 add_subdirectory(CMCDHeaders)
-
+add_subdirectory(IPFragmentStatistics)
