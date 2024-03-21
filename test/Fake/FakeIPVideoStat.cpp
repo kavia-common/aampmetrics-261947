@@ -32,8 +32,27 @@ cJSON* CHTTPStatistics::ToJson() const
     return monitor;
 }
 
+void CHTTPStatistics::IncrementCount(long, int, bool, ManifestData*)
+{
+
+}
+
 CJSON_PUBLIC(cJSON *) cJSON_CreateNumber(double num)
 {
     return nullptr;
 }
 
+CJSON_PUBLIC(cJSON_bool) cJSON_AddItemReferenceToObject(cJSON *object, const char *string, cJSON *item)
+{
+    return true;
+}
+
+CJSON_PUBLIC(cJSON *) cJSON_Parse(const char *value)
+{
+    return nullptr;
+}
+
+CJSON_PUBLIC(char *) cJSON_PrintUnformatted(const cJSON *item)
+{
+    return nullptr;
+}
