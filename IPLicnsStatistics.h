@@ -35,7 +35,7 @@
  */
 class CLicenseStatistics
 {
-private:
+protected:
 	int mTotalRotations; 		/**< total liecense rotation/switch */
 	int mTotalEncryptedToClear; 	/**< Encrypted to clear liecense switch */
 	int mTotalClearToEncrypted; 	/**< Clear to encrypted liecense switch */
