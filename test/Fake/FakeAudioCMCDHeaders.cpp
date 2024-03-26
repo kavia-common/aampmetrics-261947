@@ -18,7 +18,6 @@
 */
 #include "AudioCMCDHeaders.h"
 
-
 void CMCDHeaders::SetNextRange(const std::string &CMCDNextRangeRequest)
 {
 }
