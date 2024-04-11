@@ -59,7 +59,6 @@ struct ManifestData
  */
 class ManifestGenericStats
 {
-protected:
 	bool isInitialized;
 	MapManifestData mManifestData;
 public:
