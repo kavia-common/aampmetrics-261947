@@ -39,7 +39,7 @@ typedef std::map<std::string, unsigned int>  MapSessionSummary; // Session summa
  */
 class CSessionSummary
 {
-private:
+protected:
 	bool isInitialized;
 	MapSessionSummary mSessionSummaryMap;
 public:

@@ -40,7 +40,7 @@ typedef std::map<std::string, unsigned int>  MapLatencyReport; // Latency Report
  */
 class CLatencyReport
 {
-private:
+protected:
 	bool isInitialized;
 	MapLatencyReport mLatencyReportMap;
 public:
